@@ -1,0 +1,90 @@
+.fd-popup {
+  position: absolute;
+  /* place popup directly below the toggle and align to the right edge */
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  /* allow width to be controlled inline but enforce sensible min/max */
+  width: 260px;
+  min-width: 200px;
+  max-width: 420px;
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  border-radius: 4px;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  box-sizing: border-box;
+  -webkit-overflow-scrolling: touch;
+}
+
+.fd-search {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+.fd-list { margin-top: 8px; }
+.fd-select-all { font-weight: 600; margin-bottom: 6px; display:flex; align-items:center; }
+
+.fd-scroll {
+  max-height: 200px;
+  overflow: auto;
+  border-top: 1px solid #f3f3f3;
+  padding-top: 6px;
+}
+
+/* each option takes a full-width row; checkbox stays fixed size and text truncates */
+.fd-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  cursor: pointer;
+  gap: 8px;
+  justify-content: flex-start;
+}
+.fd-item:hover { background: #fafafa; }
+
+.fd-item input[type="checkbox"] { flex: 0 0 auto; }
+.fd-item span { display: inline-block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fd-empty { padding:8px; color:#666; font-size:13px; }
+
+.fd-actions {
+  display:flex;
+  gap:8px;
+  margin-top:8px;
+  align-items:center;
+}
+.fd-btn { padding:6px 10px; border:1px solid #ddd; background:#f5f5f5; border-radius:4px; cursor:pointer; }
+.fd-btn.primary { background:#1976d2; color:#fff; border-color:#1976d2; }
+
+.dp-th-inner {
+  position: relative;        /* allow absolute positioning of icon */
+  padding-right: 28px;       /* reserve space for the icon on the right */
+  font-weight: 600;
+  display: block;
+}
+
+.dp-th-text { display: inline-block; }
+
+/* wrapper keeps the dropdown toggle absolutely positioned inside the header */
+.dp-filter-wrapper {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.dp-filter-wrapper .fd-toggle-btn { padding: 3px 6px; font-size: 12px; }
+
+.dp-table { border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; }
+.dp-table th, .dp-table td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: middle; }
+.dp-table tbody tr:nth-child(even) { background: #fbfbfb; }
+.dp-table tbody tr:hover { background: #f1f7ff; }

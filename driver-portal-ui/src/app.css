@@ -1,0 +1,41 @@
+.dp-th-inner {
+  position: relative;        /* allow absolute positioning of icon */
+  padding-right: 28px;       /* reserve space for the icon on the right */
+  font-weight: 600;
+  display: block;            /* keep normal flow and left-aligned text */
+}
+
+.dp-th-text {
+  display: inline-block;
+}
+
+/* wrapper keeps the dropdown inline but we absolutely position the toggle inside it */
+.dp-filter-wrapper {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+/* optional — make the FilterDropdown button smaller inside header */
+.dp-filter-wrapper .fd-toggle-btn {
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+/* keep other table styling */
+.dp-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+.dp-table th, .dp-table td {
+  border: 1px solid #e6e6e6;
+  padding: 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+.dp-table tbody tr:nth-child(even) { background: #fbfbfb; }
+.dp-table tbody tr:hover { background: #f1f7ff; }
